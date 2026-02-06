@@ -1,3 +1,6 @@
 [submodule "learn-dutch-with-claude"]
 	path = learn-dutch-with-claude
 	url = https://github.com/ysle0/learn-dutch-with-claude
+[submodule "web/themes/hugo-book"]
+	path = web/themes/hugo-book
+	url = https://github.com/alex-shpak/hugo-book

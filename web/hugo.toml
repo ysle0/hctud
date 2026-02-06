@@ -1,0 +1,29 @@
+baseURL = 'http://example.org/'
+languageCode = 'ko-kr'
+title = 'Learn Dutch with Claude'
+theme = 'hugo-book'
+
+# Exclude intermediate, README, and AI-assistant specific files
+ignoreFiles = [
+    'README\.md$', 
+    '\.tmp$', 
+    '\.bak$', 
+    '~$', 
+    'CLAUDE\.md$', 
+    'GEMINI\.md$', 
+    '\.claude$', 
+    '\.gemini$'
+]
+
+[params]
+  # (Optional, default true) Show the table of contents
+  BookToC = true
+  
+  # (Optional, default true) Show the navigation menu
+  BookMenuBundle = '/menu'
+
+  # (Optional, default true) Show the section navigation
+  BookSection = '*'
+
+  # (Optional) Search config
+  BookSearch = true
